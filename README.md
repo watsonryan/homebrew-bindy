@@ -23,7 +23,9 @@ Open **Setup → Reload open chats** in Bindy or restart Codex. Review the four 
 
 Press **⌘⇧B** to see your Sessions, **⌘⇧Enter** to jump to the latest request or **⌘⇧Space** to start a separate Quick ask. Use **Review** to answer supported prompts in the popup. [Learn how replies work](https://github.com/watsonryan/Bindy/blob/main/docs/guide.md#replying-to-a-question) and check [terminal support](https://github.com/watsonryan/Bindy/blob/main/docs/terminals.md).
 
-Turn on **Hide when idle** from the glasses menu to reduce memory between alerts. In **Settings → Notifications**, choose **Silence alerts for the focused pane** to skip pop-ups while you’re working in that pane. You can also review the last 50 alerts, mute a project, snooze pop-ups or turn on Do Not Disturb.
+With all four Codex hooks trusted, Bindy can reconnect to active chats on the shared local server after restarting. Choose **Send to session** to share a screenshot or follow up in a working or idle Codex chat. Use **Quick ask → History → Keep chats after restart** to save encrypted transcripts and text drafts. History is off by default.
+
+Turn on **Hide when idle** from the glasses menu to reduce memory between alerts. In **Settings → Notifications**, choose **Ask test question** to check local replies or **Silence alerts for the focused pane** to skip pop-ups while you’re working in that pane. Review the last 50 alerts to find out why each appeared or stayed quiet. You can also mute a project, snooze pop-ups or turn on Do Not Disturb.
 
 To uninstall, turn off **Open at login**, remove the hooks you enabled from Settings, quit Bindy and restart affected CLIs. Then run `brew uninstall --cask bindy`. Your preferences in `~/.bindy` are preserved.
 
