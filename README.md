@@ -17,7 +17,9 @@ bindyctl setup install codex
 bindyctl start
 ```
 
-Restart Codex, review the four Bindy commands in `/hooks`, then run `bindyctl doctor`. Turn on **Hide when idle** from the glasses menu to reduce memory between alerts. Choose **Notification history** to review the last 50 alerts and mute a project. **Do Not Disturb** pauses pop-ups indefinitely. **Snooze** pauses them for 15 minutes to 4 hours. Claude Code is opt-in.
+Open **Setup → Reload open chats** in Bindy or restart Codex. Review the four Bindy commands in `/hooks`, then run `bindyctl doctor`. Start with **Stop** for completion alerts. See the [setup guide](https://github.com/watsonryan/Bindy/blob/main/docs/guide.md#check-codex) for details. Claude Code is opt-in.
+
+Turn on **Hide when idle** from the glasses menu to reduce memory between alerts. In **Settings → Notifications**, choose **Silence alerts for the focused iTerm pane** to skip pop-ups while you’re working in that pane. You can also review the last 50 alerts, mute a project, snooze pop-ups or turn on Do Not Disturb.
 
 To uninstall, turn off **Open at login**, remove the hooks you enabled from Settings, quit Bindy and restart affected CLIs. Then run `brew uninstall --cask bindy`. Your preferences in `~/.bindy` are preserved.
 
