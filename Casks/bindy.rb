@@ -1,6 +1,6 @@
 cask "bindy" do
-  version "0.8.0-beta.1"
-  sha256 "c020221d6475f7433a92a8720f0182323ad6ba4aed1689d07c2a1c0fd80b51a1"
+  version "0.9.0-beta.1"
+  sha256 "7328a1e85aec5cdaf3d1daca9a751c3e93b693e89acc7c4af112947e14d44e42"
 
   url "https://github.com/watsonryan/Bindy/releases/download/v#{version}/Bindy-#{version}-mac-arm64.zip"
   name "Bindy"
